@@ -1,0 +1,2 @@
+C:/Users/Rudson/AndroidStudioProjects/casa_na_nuvem/android/app/.cxx/Debug/x45243j2/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/Rudson/AndroidStudioProjects/casa_na_nuvem/android/app/.cxx/Debug/x45243j2/armeabi-v7a/CMakeFiles/rebuild_cache.dir

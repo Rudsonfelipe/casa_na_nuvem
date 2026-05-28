@@ -1,0 +1,2 @@
+C:/Users/Rudson/AndroidStudioProjects/casa_na_nuvem/android/app/.cxx/Debug/x45243j2/x86/CMakeFiles/edit_cache.dir
+C:/Users/Rudson/AndroidStudioProjects/casa_na_nuvem/android/app/.cxx/Debug/x45243j2/x86/CMakeFiles/rebuild_cache.dir
